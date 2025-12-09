@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Box Model - Web Development Basics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 class="h1">Web Development Basics</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="html-intro.html">HTML Intro</a></li>
+                <li><a href="html-tags.html">HTML Tags</a></li>
+                <li><a href="css-intro.html">CSS Intro</a></li>
+                <li><a href="css-box-model.html">Box Model</a></li>
+                <li><a href="css-layout.html">CSS Layout</a></li>
+                <li><a href="examples.html">Examples</a></li>
+                <li><a href="references.html">References</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>CSS Box Model</h2>
+        <p>The CSS Box Model is a fundamental concept that describes how elements are structured on a web page.</p>
+
+        <h3>Box Model Components</h3>
+        <div class="box-model-demo">
+            <div style="text-align: center; padding-top: 50px; color: white;">
+                Content Area
+            </div>
+        </div>
+        
+        <div style="text-align: center; margin: 20px 0;">
+            <span class="content-label">Content</span> → 
+            <span class="padding-label">Padding</span> → 
+            <span class="border-label">Border</span> → 
+            <span class="margin-label">Margin</span>
+        </div>
+
+        <table>
+            <tr>
+                <th>Component</th>
+                <th>Description</th>
+                <th>CSS Property</th>
+            </tr>
+            <tr>
+                <td>Content</td>
+                <td>The actual content of the element (text, images, etc.)</td>
+                <td><code>width</code>, <code>height</code></td>
+            </tr>
+            <tr>
+                <td>Padding</td>
+                <td>Space between content and border (inside the element)</td>
+                <td><code>padding</code>, <code>padding-top</code>, etc.</td>
+            </tr>
+            <tr>
+                <td>Border</td>
+                <td>Border surrounding the padding (and content)</td>
+                <td><code>border</code>, <code>border-width</code>, etc.</td>
+            </tr>
+            <tr>
+                <td>Margin</td>
+                <td>Space outside the border (between elements)</td>
+                <td><code>margin</code>, <code>margin-top</code>, etc.</td>
+            </tr>
+        </table>
+
+        <h3>Box Sizing</h3>
+        <div class="code-example">
+            <span class="code-comment">/* Default - width/height apply to content only */</span><br>
+            <span class="code-selector">.element</span> {<br>
+            &nbsp;&nbsp;<span class="code-property">box-sizing</span>: <span class="code-value">content-box</span>;<br>
+            &nbsp;&nbsp;<span class="code-property">width</span>: <span class="code-value">200px</span>;<br>
+            &nbsp;&nbsp;<span class="code-property">padding</span>: <span class="code-value">20px</span>;<br>
+            &nbsp;&nbsp;<span class="code-property">border</span>: <span class="code-value">5px solid black</span>;<br>
+            }<br>
+            <span class="code-comment">/* Total width = 200 + 20 + 20 + 5 + 5 = 250px */</span><br><br>
+            
+            <span class="code-comment">/* Border-box - width/height include padding and border */</span><br>
+            <span class="code-selector">.element</span> {<br>
+            &nbsp;&nbsp;<span class="code-property">box-sizing</span>: <span class="code-value">border-box</span>;<br>
+            &nbsp;&nbsp;<span class="code-property">width</span>: <span class="code-value">200px</span>;<br>
+            &nbsp;&nbsp;<span class="code-property">padding</span>: <span class="code-value">20px</span>;<br>
+            &nbsp;&nbsp;<span class="code-property">border</span>: <span class="code-value">5px solid black</span>;<br>
+            }<br>
+            <span class="code-comment">/* Total width = 200px (includes padding and border) */</span>
+        </div>
+
+        <h3>Margin Collapsing</h3>
+        <p>When two vertical margins meet, they collapse to form a single margin equal to the largest of the two margins.</p>
+        
+        <div class="code-example">
+            <span class="code-selector">.box1</span> {<br>
+            &nbsp;&nbsp;<span class="code-property">margin-bottom</span>: <span class="code-value">30px</span>;<br>
+            }<br>
+            <span class="code-selector">.box2</span> {<br>
+            &nbsp;&nbsp;<span class="code-property">margin-top</span>: <span class="code-value">20px</span>;<br>
+            }<br>
+            <span class="code-comment">/* Space between boxes = 30px (not 50px) */</span>
+        </div>
+
+        <h3>Shorthand Properties</h3>
+        <div class="code-example">
+            <span class="code-comment">/* Four values: top right bottom left */</span><br>
+            <span class="code-property">margin</span>: <span class="code-value">10px 20px 30px 40px</span>;<br><br>
+            
+            <span class="code-comment">/* Three values: top right/left bottom */</span><br>
+            <span class="code-property">margin</span>: <span class="code-value">10px 20px 30px</span>;<br><br>
+            
+            <span class="code-comment">/* Two values: top/bottom right/left */</span><br>
+            <span class="code-property">margin</span>: <span class="code-value">10px 20px</span>;<br><br>
+            
+            <span class="code-comment">/* One value: all sides */</span><br>
+            <span class="code-property">margin</span>: <span class="code-value">10px</span>;
+        </div>
+
+        <p><a href="css-intro.html">&larr; Back to CSS Introduction</a> | <a href="css-layout.html">Next: CSS Layout &rarr;</a></p>
+    </main>
+
+    <footer>
+        <p>Basics on Web Development Website</p>
+        <p>© 2025 - Designed By: The Programmer</p>
+    </footer>
+</body>
+</html>

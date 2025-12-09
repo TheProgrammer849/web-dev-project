@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Code Examples - Web Development Basics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 class="h1">Web Development Basics</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="html-intro.html">HTML Intro</a></li>
+                <li><a href="html-tags.html">HTML Tags</a></li>
+                <li><a href="css-intro.html">CSS Intro</a></li>
+                <li><a href="css-box-model.html">Box Model</a></li>
+                <li><a href="css-layout.html">CSS Layout</a></li>
+                <li><a href="examples.html">Examples</a></li>
+                <li><a href="references.html">References</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Complete Code Examples</h2>
+        <p>These examples combine HTML and CSS concepts that we have learned so far in this website.</p>
+
+        <h3>Example 1: Complete HTML Page with CSS</h3>
+        <div class="code-example">
+            <span class="code-comment">&lt;!DOCTYPE html&gt;</span><br>
+            <span class="code-tag">&lt;html&gt;</span><br>
+            <span class="code-tag">&lt;head&gt;</span><br>
+            &nbsp;&nbsp;<span class="code-tag">&lt;title&gt;</span>Example Page<span class="code-tag">&lt;/title&gt;</span><br>
+            &nbsp;&nbsp;<span class="code-tag">&lt;style&gt;</span><br>
+            &nbsp;&nbsp;<span class="code-comment">/* CSS starts here */</span><br>
+            &nbsp;&nbsp;<span class="code-selector">body</span> {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-property">font-family</span>: <span class="code-value">Arial, sans-serif</span>;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-property">margin</span>: <span class="code-value">0</span>;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-property">padding</span>: <span class="code-value">20px</span>;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-property">background-color</span>: <span class="code-value">#f0f0f0</span>;<br>
+            &nbsp;&nbsp;}<br>
+            &nbsp;&nbsp;<span class="code-selector">.container</span> {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-property">width</span>: <span class="code-value">80%</span>;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-property">margin</span>: <span class="code-value">0 auto</span>;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-property">background-color</span>: <span class="code-value">white</span>;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-property">padding</span>: <span class="code-value">20px</span>;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-property">border</span>: <span class="code-value">1px solid #ddd</span>;<br>
+            &nbsp;&nbsp;}<br>
+            &nbsp;&nbsp;<span class="code-tag">&lt;/style&gt;</span><br>
+            <span class="code-tag">&lt;/head&gt;</span><br>
+            <span class="code-tag">&lt;body&gt;</span><br>
+            &nbsp;&nbsp;<span class="code-tag">&lt;div</span> <span class="code-attr">class=</span><span class="code-string">"container"</span><span class="code-tag">&gt;</span><br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-tag">&lt;h1&gt;</span>Welcome<span class="code-tag">&lt;/h1&gt;</span><br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-tag">&lt;p&gt;</span>This is a paragraph.<span class="code-tag">&lt;/p&gt;</span><br>
+            &nbsp;&nbsp;<span class="code-tag">&lt;/div&gt;</span><br>
+            <span class="code-tag">&lt;/body&gt;</span><br>
+            <span class="code-tag">&lt;/html&gt;</span>
+        </div>
+        <div class="image-space">
+            <img src="images/image-one.png" alt="example-one">
+        </div>
+
+        <h3>Example 2: Navigation Menu</h3>
+        <div class="code-example">
+            <span class="code-comment">&lt;!-- HTML --&gt;</span><br>
+            <span class="code-tag">&lt;nav&gt;</span><br>
+            &nbsp;&nbsp;<span class="code-tag">&lt;ul&gt;</span><br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-tag">&lt;li&gt;&lt;a</span> <span class="code-attr">href=</span><span class="code-string">"index.html"</span><span class="code-tag">&gt;</span>Home<span class="code-tag">&lt;/a&gt;&lt;/li&gt;</span><br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-tag">&lt;li&gt;&lt;a</span> <span class="code-attr">href=</span><span class="code-string">"about.html"</span><span class="code-tag">&gt;</span>About<span class="code-tag">&lt;/a&gt;&lt;/li&gt;</span><br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-tag">&lt;li&gt;&lt;a</span> <span class="code-attr">href=</span><span class="code-string">"contact.html"</span><span class="code-tag">&gt;</span>Contact<span class="code-tag">&lt;/a&gt;&lt;/li&gt;</span><br>
+            &nbsp;&nbsp;<span class="code-tag">&lt;/ul&gt;</span><br>
+            <span class="code-tag">&lt;/nav&gt;</span><br><br>
+            
+            <span class="code-comment">/* CSS */</span><br>
+            <span class="code-selector">nav ul</span> {<br>
+            &nbsp;&nbsp;<span class="code-property">list-style-type</span>: <span class="code-value">none</span>;<br>
+            &nbsp;&nbsp;<span class="code-property">padding</span>: <span class="code-value">0</span>;<br>
+            &nbsp;&nbsp;<span class="code-property">margin</span>: <span class="code-value">0</span>;<br>
+            &nbsp;&nbsp;<span class="code-property">background-color</span>: <span class="code-value">#333</span>;<br>
+            &nbsp;&nbsp;<span class="code-property">overflow</span>: <span class="code-value">hidden</span>;<br>
+            }<br>
+            <span class="code-selector">nav li</span> {<br>
+            &nbsp;&nbsp;<span class="code-property">float</span>: <span class="code-value">left</span>;<br>
+            }<br>
+            <span class="code-selector">nav a</span> {<br>
+            &nbsp;&nbsp;<span class="code-property">display</span>: <span class="code-value">block</span>;<br>
+            &nbsp;&nbsp;<span class="code-property">color</span>: <span class="code-value">white</span>;<br>
+            &nbsp;&nbsp;<span class="code-property">text-align</span>: <span class="code-value">center</span>;<br>
+            &nbsp;&nbsp;<span class="code-property">padding</span>: <span class="code-value">14px 16px</span>;<br>
+            &nbsp;&nbsp;<span class="code-property">text-decoration</span>: <span class="code-value">none</span>;<br>
+            }<br>
+            <span class="code-selector">nav a:hover</span> {<br>
+            &nbsp;&nbsp;<span class="code-property">background-color</span>: <span class="code-value">#111</span>;<br>
+            }
+        </div>
+        <div class="image-space">
+            <img src="images/image-two.png" alt="example-two">
+        </div>
+
+        <h3>Example 3: Box Model Demonstration</h3>
+        <div class="code-example">
+            <span class="code-comment">&lt;!-- HTML --&gt;</span><br>
+            <span class="code-tag">&lt;div</span> <span class="code-attr">class=</span><span class="code-string">"box"</span><span class="code-tag">&gt;</span><br>
+            &nbsp;&nbsp;Content inside the box<br>
+            <span class="code-tag">&lt;/div&gt;</span><br><br>
+            
+            <span class="code-comment">/* CSS */</span><br>
+            <span class="code-selector">.box</span> {<br>
+            &nbsp;&nbsp;<span class="code-property">width</span>: <span class="code-value">200px</span>;<br>
+            &nbsp;&nbsp;<span class="code-property">height</span>: <span class="code-value">100px</span>;<br>
+            &nbsp;&nbsp;<span class="code-property">background-color</span>: <span class="code-value">lightblue</span>;<br>
+            &nbsp;&nbsp;<span class="code-property">padding</span>: <span class="code-value">20px</span>; <span class="code-comment">/* Inside space */</span><br>
+            &nbsp;&nbsp;<span class="code-property">border</span>: <span class="code-value">5px solid navy</span>; <span class="code-comment">/* Border */</span><br>
+            &nbsp;&nbsp;<span class="code-property">margin</span>: <span class="code-value">30px</span>; <span class="code-comment">/* Outside space */</span><br>
+            &nbsp;&nbsp;<span class="code-property">text-align</span>: <span class="code-value">center</span>;<br>
+            &nbsp;&nbsp;<span class="code-property">line-height</span>: <span class="code-value">100px</span>;<br>
+            }
+        </div>
+        <div class="image-space">
+            <img src="images/image-three.png" alt="example-three">
+        </div>
+
+        <h3>Example 4: Page Layout with Header, Main, Footer</h3>
+        <div class="code-example">
+            <span class="code-comment">&lt;!DOCTYPE html&gt;</span><br>
+            <span class="code-tag">&lt;html&gt;</span><br>
+            <span class="code-tag">&lt;head&gt;</span><br>
+            &nbsp;&nbsp;<span class="code-tag">&lt;title&gt;</span>Layout Example<span class="code-tag">&lt;/title&gt;</span><br>
+            &nbsp;&nbsp;<span class="code-tag">&lt;style&gt;</span><br>
+            &nbsp;&nbsp;<span class="code-selector">*</span> {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-property">box-sizing</span>: <span class="code-value">border-box</span>;<br>
+            &nbsp;&nbsp;}<br>
+            &nbsp;&nbsp;<span class="code-selector">body</span> {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-property">margin</span>: <span class="code-value">0</span>;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-property">font-family</span>: <span class="code-value">Arial</span>;<br>
+            &nbsp;&nbsp;}<br>
+            &nbsp;&nbsp;<span class="code-selector">header</span> {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-property">background-color</span>: <span class="code-value">#333</span>;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-property">color</span>: <span class="code-value">white</span>;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-property">padding</span>: <span class="code-value">20px</span>;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-property">text-align</span>: <span class="code-value">center</span>;<br>
+            }<br>
+            &nbsp;&nbsp;<span class="code-selector">main</span> {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-property">padding</span>: <span class="code-value">20px</span>;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-property">min-height</span>: <span class="code-value">400px</span>;<br>
+            }<br>
+            &nbsp;&nbsp;<span class="code-selector">footer</span> {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-property">background-color</span>: <span class="code-value">#333</span>;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-property">color</span>: <span class="code-value">white</span>;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-property">text-align</span>: <span class="code-value">center</span>;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-property">padding</span>: <span class="code-value">10px</span>;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-property">position</span>: <span class="code-value">fixed</span>;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-property">bottom</span>: <span class="code-value">0</span>;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-property">width</span>: <span class="code-value">100%</span>;<br>
+            &nbsp;&nbsp;}<br>
+            &nbsp;&nbsp;<span class="code-tag">&lt;/style&gt;</span><br>
+            <span class="code-tag">&lt;/head&gt;</span><br>
+            <span class="code-tag">&lt;body&gt;</span><br>
+            &nbsp;&nbsp;<span class="code-tag">&lt;header&gt;</span><br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-tag">&lt;h1&gt;</span>My Website<span class="code-tag">&lt;/h1&gt;</span><br>
+            &nbsp;&nbsp;<span class="code-tag">&lt;/header&gt;</span><br>
+            &nbsp;&nbsp;<span class="code-tag">&lt;main&gt;</span><br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-tag">&lt;p&gt;</span>Main content goes here.<span class="code-tag">&lt;/p&gt;</span><br>
+            &nbsp;&nbsp;<span class="code-tag">&lt;/main&gt;</span><br>
+            &nbsp;&nbsp;<span class="code-tag">&lt;footer&gt;</span><br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-tag">&lt;p&gt;</span>© 2025 My Website<span class="code-tag">&lt;/p&gt;</span><br>
+            &nbsp;&nbsp;<span class="code-tag">&lt;/footer&gt;</span><br>
+            <span class="code-tag">&lt;/body&gt;</span><br>
+            <span class="code-tag">&lt;/html&gt;</span>
+        </div>
+        <div class="image-space">
+            <img src="images/image-four.png" alt="example-four">
+        </div>
+
+        <p><a href="css-layout.html">&larr; Back to CSS Layout</a> | <a href="references.html">Next: References &rarr;</a></p>
+    </main>
+
+    <footer>
+        <p>Basics on Web Development Website</p>
+        <p>© 2025 - Designed By: The Programmer</p>
+    </footer>
+</body>
+</html>

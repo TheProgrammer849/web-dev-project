@@ -1,0 +1,278 @@
+/* ============================================
+   CSS BASED ON LECTURE 5, 6, 7 CONTENT ONLY
+   ============================================ */
+
+/* 1. UNIVERSAL SELECTOR (Lecture 5 - Selectors) */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* 2. ELEMENT SELECTORS (Lecture 5 - Element selectors) */
+body {
+    font-family: Arial, Helvetica, sans-serif; /* Lecture 5 - font-family */
+    font-size: 16px; /* Lecture 5 - font-size */
+    line-height: 1.5; /* Lecture 5 - line height */
+    color: #333333; /* Lecture 5 - color */
+    background-color: #f5f5f5; /* Lecture 5 - background-color */
+}
+
+/* 3. HEADER STYLES */
+header {
+    background-color: #2c3e50; /* Lecture 5 - background-color */
+    color: white; /* Lecture 5 - color */
+    padding: 20px; /* Lecture 6 - padding */
+    border-bottom: 3px solid #3498db; /* Lecture 5 - border */
+}
+
+header h1 {
+    text-align: center; /* Lecture 5 - text-align */
+    margin-bottom: 10px; /* Lecture 6 - margin */
+}
+
+/* 4. NAVIGATION (Lecture 7 - display property) */
+nav {
+    text-align: center; /* Lecture 5 - text-align */
+}
+
+nav ul {
+    list-style-type: none; /* Lecture 5 - list styling */
+}
+
+nav li {
+    display: inline-block; /* Lecture 7 - display: inline-block */
+    margin: 0 15px; /* Lecture 6 - margin */
+}
+
+nav a {
+    color: white; /* Lecture 5 - color */
+    text-decoration: none; /* Lecture 5 - text-decoration */
+    font-weight: bold; /* Lecture 5 - font-weight */
+    padding: 5px 10px; /* Lecture 6 - padding */
+}
+
+nav a:hover {
+    background-color: #3498db; /* Lecture 5 - pseudo-class */
+    border-radius: 3px; /* Lecture 5 - border-radius */
+}
+
+/* 5. MAIN CONTENT AREA (Lecture 6 - Box Model) */
+main {
+    width: 80%; /* Lecture 5 - width */
+    margin: 20px auto; /* Lecture 6 - margin (centering) */
+    background-color: white; /* Lecture 5 - background-color */
+    padding: 30px; /* Lecture 6 - padding */
+    border: 1px solid #dddddd; /* Lecture 5 - border */
+    border-radius: 5px; /* Lecture 5 - border-radius */
+}
+
+/* 6. HEADINGS (Lecture 5) */
+h1, h2, h3, h4 {
+    color: #2c3e50; /* Lecture 5 - color */
+    margin-bottom: 15px; /* Lecture 6 - margin */
+}
+.h1{
+    color: aqua;
+}
+h2 {
+    border-bottom: 2px solid #3498db; /* Lecture 5 - border */
+    padding-bottom: 10px; /* Lecture 6 - padding */
+    margin-top: 25px; /* Lecture 6 - margin */
+}
+
+h3 {
+    color: #3498db; /* Lecture 5 - color */
+    margin-top: 20px; /* Lecture 6 - margin */
+}
+
+/* 7. PARAGRAPHS AND TEXT (Lecture 5) */
+p {
+    margin-bottom: 15px; /* Lecture 6 - margin */
+    line-height: 1.6; /* Lecture 5 - line-height */
+}
+
+/* 8. LISTS (Lecture 5) */
+ul, ol {
+    margin-left: 30px; /* Lecture 6 - margin */
+    margin-bottom: 15px; /* Lecture 6 - margin */
+}
+
+li {
+    margin-bottom: 5px; /* Lecture 6 - margin */
+}
+
+/* 9. CODE EXAMPLES (Lecture 5) */
+.code-example {
+    background-color: #f8f9fa; /* Lecture 5 - background-color */
+    border: 1px solid #dee2e6; /* Lecture 5 - border */
+    padding: 15px; /* Lecture 6 - padding */
+    margin: 15px 0; /* Lecture 6 - margin */
+    font-family: 'Courier New', Courier, monospace; /* Lecture 5 - font-family */
+    overflow-x: auto; /* Lecture 5 - overflow */
+}
+
+.code-tag {
+    color: #d63384; /* Lecture 5 - color */
+}
+
+.code-attr {
+    color: #0d6efd; /* Lecture 5 - color */
+}
+
+/* 10. IMAGES (Lecture 5) */
+img {
+    max-width: 100%; /* Lecture 5 - max-width */
+    height: auto; /* Lecture 5 - height */
+    display: block; /* Lecture 7 - display: block */
+    margin: 15px auto; /* Lecture 6 - margin */
+    border: 1px solid #ddd; /* Lecture 5 - border */
+    padding: 5px; /* Lecture 6 - padding */
+    background-color: white; /* Lecture 5 - background-color */
+}
+
+/* 11. TABLES (Lecture content from HTML) */
+table {
+    width: 100%; /* Lecture 5 - width */
+    border-collapse: collapse; /* Lecture 5 - border-collapse */
+    margin: 20px 0; /* Lecture 6 - margin */
+}
+
+th, td {
+    border: 1px solid #ddd; /* Lecture 5 - border */
+    padding: 12px; /* Lecture 6 - padding */
+    text-align: left; /* Lecture 5 - text-align */
+}
+
+th {
+    background-color: #2c3e50; /* Lecture 5 - background-color */
+    color: white; /* Lecture 5 - color */
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9; /* Lecture 5 - pseudo-class */
+}
+
+/* 12. LINKS (Lecture 5) */
+a {
+    color: #3498db; /* Lecture 5 - color */
+    text-decoration: none; /* Lecture 5 - text-decoration */
+}
+
+a:hover {
+    text-decoration: underline; /* Lecture 5 - pseudo-class */
+}
+
+/* 13. BLOCKQUOTES (Lecture 5) */
+blockquote {
+    border-left: 4px solid #3498db; /* Lecture 5 - border */
+    padding-left: 15px; /* Lecture 6 - padding */
+    margin: 15px 0; /* Lecture 6 - margin */
+    font-style: italic; /* Lecture 5 - font-style */
+    color: #666; /* Lecture 5 - color */
+}
+
+/* 14. FOOTER (Lecture 5, 6) */
+footer {
+    background-color: #2c3e50; /* Lecture 5 - background-color */
+    color: white; /* Lecture 5 - color */
+    text-align: center; /* Lecture 5 - text-align */
+    padding: 20px; /* Lecture 6 - padding */
+    margin-top: 30px; /* Lecture 6 - margin */
+    border-top: 3px solid #3498db; /* Lecture 5 - border */
+}
+
+/* 15. HORIZONTAL RULE (Lecture 5) */
+hr {
+    border: none; /* Lecture 5 - border */
+    border-top: 1px solid #ddd; /* Lecture 5 - border */
+    margin: 25px 0; /* Lecture 6 - margin */
+}
+
+/* 16. BOX MODEL DEMO (Lecture 6) */
+.box-model-demo {
+    width: 300px; /* Lecture 5 - width */
+    height: 200px; /* Lecture 5 - height */
+    background-color: #e74c3c; /* Lecture 5 - background-color (Content) */
+    padding: 20px; /* Lecture 6 - padding (Padding area) */
+    border: 10px solid #3498db; /* Lecture 5 - border (Border) */
+    margin: 30px auto; /* Lecture 6 - margin (Margin) */
+}
+
+.content-label {
+    background-color: #e74c3c; /* Lecture 5 */
+    color: white;
+    padding: 5px;
+}
+
+.padding-label {
+    background-color: #2ecc71; /* Lecture 5 */
+    color: white;
+    padding: 5px;
+}
+
+.border-label {
+    background-color: #3498db; /* Lecture 5 */
+    color: white;
+    padding: 5px;
+}
+
+.margin-label {
+    background-color: #9b59b6; /* Lecture 5 */
+    color: white;
+    padding: 5px;
+}
+
+/* 17. LAYOUT DEMO (Lecture 7) */
+.layout-container {
+    border: 2px solid #2c3e50; /* Lecture 5 - border */
+    padding: 15px; /* Lecture 6 - padding */
+    margin: 20px 0; /* Lecture 6 - margin */
+}
+
+.block-demo {
+    background-color: #3498db; /* Lecture 5 */
+    color: white;
+    padding: 15px; /* Lecture 6 */
+    margin: 10px 0; /* Lecture 6 */
+    text-align: center; /* Lecture 5 */
+}
+
+.inline-demo {
+    background-color: #2ecc71; /* Lecture 5 */
+    color: white;
+    padding: 5px 10px; /* Lecture 6 */
+    margin: 0 5px; /* Lecture 6 */
+}
+
+.inline-block-demo {
+    display: inline-block; /* Lecture 7 - display: inline-block */
+    background-color: #e74c3c; /* Lecture 5 */
+    color: white;
+    padding: 10px; /* Lecture 6 */
+    margin: 5px; /* Lecture 6 */
+    width: 100px; /* Lecture 5 */
+    text-align: center; /* Lecture 5 */
+}
+
+/* 18. PAGE SPECIFIC */
+.home-intro {
+    font-size: 1.2em; /* Lecture 5 - font-size */
+    text-align: center; /* Lecture 5 - text-align */
+    padding: 20px; /* Lecture 6 - padding */
+    background-color: #e8f4fc; /* Lecture 5 - background-color */
+    border-radius: 5px; /* Lecture 5 - border-radius */
+    margin-bottom: 30px; /* Lecture 6 - margin */
+}
+
+.note {
+    background-color: #fff3cd; /* Lecture 5 */
+    border: 1px solid #ffeaa7; /* Lecture 5 */
+    padding: 15px; /* Lecture 6 */
+    margin: 15px 0; /* Lecture 6 */
+    border-radius: 5px; /* Lecture 5 */
+}
+.image-space{
+    width: 70%;
+    justify-self: center;
+    height: auto;
+}

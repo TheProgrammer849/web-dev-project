@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Layout - Web Development Basics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 class="h1">Web Development Basics</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="html-intro.html">HTML Intro</a></li>
+                <li><a href="html-tags.html">HTML Tags</a></li>
+                <li><a href="css-intro.html">CSS Intro</a></li>
+                <li><a href="css-box-model.html">Box Model</a></li>
+                <li><a href="css-layout.html">CSS Layout</a></li>
+                <li><a href="examples.html">Examples</a></li>
+                <li><a href="references.html">References</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>CSS Layout</h2>
+        <p>CSS provides several properties to control the layout of elements on a web page.</p>
+
+        <h3>Display Property</h3>
+        <div class="layout-container">
+            <h4>Block Elements</h4>
+            <div class="block-demo">Block Element 1</div>
+            <div class="block-demo">Block Element 2</div>
+            <p>Block elements start on a new line and take full width.</p>
+            
+            <h4>Inline Elements</h4>
+            <span class="inline-demo">Inline 1</span>
+            <span class="inline-demo">Inline 2</span>
+            <span class="inline-demo">Inline 3</span>
+            <p>Inline elements flow within content and don't start new lines.</p>
+            
+            <h4>Inline-Block Elements</h4>
+            <div class="inline-block-demo">Inline-Block 1</div>
+            <div class="inline-block-demo">Inline-Block 2</div>
+            <div class="inline-block-demo">Inline-Block 3</div>
+            <p>Inline-block elements flow like inline but can have width/height set.</p>
+        </div>
+
+        <table>
+            <tr>
+                <th>Display Value</th>
+                <th>Description</th>
+                <th>Example Elements</th>
+            </tr>
+            <tr>
+                <td><code>block</code></td>
+                <td>Starts on new line, takes full width</td>
+                <td>&lt;div&gt;, &lt;p&gt;, &lt;h1&gt;-&lt;h6&gt;</td>
+            </tr>
+            <tr>
+                <td><code>inline</code></td>
+                <td>Flows within content, no line break</td>
+                <td>&lt;span&gt;, &lt;a&gt;, &lt;strong&gt;</td>
+            </tr>
+            <tr>
+                <td><code>inline-block</code></td>
+                <td>Flows like inline but can have dimensions</td>
+                <td>&lt;img&gt;, &lt;button&gt;</td>
+            </tr>
+            <tr>
+                <td><code>none</code></td>
+                <td>Element is hidden and doesn't take space</td>
+                <td>Used for hiding elements</td>
+            </tr>
+        </table>
+
+        <h3>Position Property</h3>
+        <div class="code-example">
+            <span class="code-comment">/* Static - default position in normal flow */</span><br>
+            <span class="code-selector">.element</span> {<br>
+            &nbsp;&nbsp;<span class="code-property">position</span>: <span class="code-value">static</span>;<br>
+            }<br><br>
+            
+            <span class="code-comment">/* Relative - positioned relative to its normal position */</span><br>
+            <span class="code-selector">.element</span> {<br>
+            &nbsp;&nbsp;<span class="code-property">position</span>: <span class="code-value">relative</span>;<br>
+            &nbsp;&nbsp;<span class="code-property">top</span>: <span class="code-value">10px</span>;<br>
+            &nbsp;&nbsp;<span class="code-property">left</span>: <span class="code-value">20px</span>;<br>
+            }<br><br>
+            
+            <span class="code-comment">/* Absolute - positioned relative to nearest positioned ancestor */</span><br>
+            <span class="code-selector">.element</span> {<br>
+            &nbsp;&nbsp;<span class="code-property">position</span>: <span class="code-value">absolute</span>;<br>
+            &nbsp;&nbsp;<span class="code-property">top</span>: <span class="code-value">0</span>;<br>
+            &nbsp;&nbsp;<span class="code-property">right</span>: <span class="code-value">0</span>;<br>
+            }<br><br>
+            
+            <span class="code-comment">/* Fixed - positioned relative to viewport */</span><br>
+            <span class="code-selector">.element</span> {<br>
+            &nbsp;&nbsp;<span class="code-property">position</span>: <span class="code-value">fixed</span>;<br>
+            &nbsp;&nbsp;<span class="code-property">top</span>: <span class="code-value">0</span>;<br>
+            &nbsp;&nbsp;<span class="code-property">left</span>: <span class="code-value">0</span>;<br>
+            }
+        </div>
+
+        <h3>Floats and Clearfix</h3>
+        <div class="code-example">
+            <span class="code-comment">/* Floating an element */</span><br>
+            <span class="code-selector">.image</span> {<br>
+            &nbsp;&nbsp;<span class="code-property">float</span>: <span class="code-value">left</span>;<br>
+            &nbsp;&nbsp;<span class="code-property">margin</span>: <span class="code-value">0 15px 15px 0</span>;<br>
+            }<br><br>
+            
+            <span class="code-comment">/* Clearing floats */</span><br>
+            <span class="code-selector">.clearfix</span>::after {<br>
+            &nbsp;&nbsp;<span class="code-property">content</span>: <span class="code-value">""</span>;<br>
+            &nbsp;&nbsp;<span class="code-property">display</span>: <span class="code-value">table</span>;<br>
+            &nbsp;&nbsp;<span class="code-property">clear</span>: <span class="code-value">both</span>;<br>
+            }
+        </div>
+
+        <h3>More Layout Techniques to Learn</h3>
+        <ul>
+            <li><strong>Flexbox:</strong> One-dimensional layout model </li>
+            <li><strong>CSS Grid:</strong> Two-dimensional layout system </li>
+            <li><strong>Floats:</strong> Traditional method for wrapping text around images</li>
+            <li><strong>Positioning:</strong> Precise control over element placement</li>
+        </ul>
+
+        <div class="note">
+            <p><strong>Note:</strong> As a good learner ensure you do more research on the Flexbox and the Grid. Also put more practice on them, they are very useful in web development.</p>
+        </div>
+
+        <p><a href="css-box-model.html">&larr; Back to Box Model</a> | <a href="examples.html">Next: Examples &rarr;</a></p>
+    </main>
+
+    <footer>
+        <p>Basics on Web Development Website</p>
+        <p>© 2025 - Designed By: The Programmer</p>
+    </footer>
+</body>
+</html>

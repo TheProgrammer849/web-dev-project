@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Introduction - Web Development Basics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 class="h1">Web Development Basics</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="html-intro.html">HTML Intro</a></li>
+                <li><a href="html-tags.html">HTML Tags</a></li>
+                <li><a href="css-intro.html">CSS Intro</a></li>
+                <li><a href="css-box-model.html">Box Model</a></li>
+                <li><a href="css-layout.html">CSS Layout</a></li>
+                <li><a href="examples.html">Examples</a></li>
+                <li><a href="references.html">References</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>CSS Introduction</h2>
+        <p>CSS (Cascading Style Sheets) is used to style and layout web pages.</p>
+
+        <h3>CSS Syntax</h3>
+        <div class="code-example">
+            <span class="code-comment">/* This is a CSS comment */</span><br>
+            <span class="code-selector">selector</span> {<br>
+            &nbsp;&nbsp;<span class="code-property">property</span>: <span class="code-value">value</span>;<br>
+            &nbsp;&nbsp;<span class="code-property">property</span>: <span class="code-value">value</span>;<br>
+            }
+        </div>
+
+        <h3>Three Ways to Add CSS</h3>
+        
+        <h4>1. Inline CSS</h4>
+        <div class="code-example">
+            <span class="code-tag">&lt;p</span> <span class="code-attr">style=</span><span class="code-string">"color: blue; font-size: 16px;"</span><span class="code-tag">&gt;</span><br>
+            &nbsp;&nbsp;This text is blue and 16px.<br>
+            <span class="code-tag">&lt;/p&gt;</span>
+        </div>
+
+        <h4>2. Internal CSS</h4>
+        <div class="code-example">
+            <span class="code-tag">&lt;style&gt;</span><br>
+            p {<br>
+            &nbsp;&nbsp;color: blue;<br>
+            &nbsp;&nbsp;font-size: 16px;<br>
+            }<br>
+            <span class="code-tag">&lt;/style&gt;</span>
+        </div>
+
+        <h4>3. External CSS (Recommended)</h4>
+        <div class="code-example">
+            <span class="code-tag">&lt;link</span> <span class="code-attr">rel=</span><span class="code-string">"stylesheet"</span> <span class="code-attr">href=</span><span class="code-string">"style.css"</span><span class="code-tag">&gt;</span>
+        </div>
+
+        <h3>CSS Selectors</h3>
+        <table>
+            <tr>
+                <th>Selector</th>
+                <th>Example</th>
+                <th>Description</th>
+            </tr>
+            <tr>
+                <td>Element</td>
+                <td><code>p { }</code></td>
+                <td>Selects all &lt;p&gt; elements</td>
+            </tr>
+            <tr>
+                <td>Class</td>
+                <td><code>.intro { }</code></td>
+                <td>Selects elements with class="intro"</td>
+            </tr>
+            <tr>
+                <td>ID</td>
+                <td><code>#header { }</code></td>
+                <td>Selects element with id="header"</td>
+            </tr>
+            <tr>
+                <td>Universal</td>
+                <td><code>* { }</code></td>
+                <td>Selects all elements</td>
+            </tr>
+        </table>
+
+        <h3>Common CSS Properties</h3>
+        <ul>
+            <li><code>color</code> - Text color</li>
+            <li><code>background-color</code> - Background color</li>
+            <li><code>font-size</code> - Text size</li>
+            <li><code>font-family</code> - Font type</li>
+            <li><code>margin</code> - Space outside element</li>
+            <li><code>padding</code> - Space inside element</li>
+            <li><code>border</code> - Element border</li>
+            <li><code>text-align</code> - Text alignment</li>
+        </ul>
+
+        <p><a href="html-tags.html">&larr; Back to HTML Tags</a> | <a href="css-box-model.html">Next: CSS Box Model &rarr;</a></p>
+    </main>
+
+    <footer>
+        <p>Basics on Web Development Website</p>
+        <p>© 2025 - Designed By: The Programmer</p>
+    </footer>
+</body>
+</html>
